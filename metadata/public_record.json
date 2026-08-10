@@ -1,0 +1,16 @@
+{
+  "access": "public",
+  "affiliation": "Universidad Autónoma de Nayarit",
+  "concept_doi": "Pending concept DOI",
+  "creator": "Alejandro Natanael Muro Rubio",
+  "doi": "10.5281/zenodo.21869975",
+  "license_granted": false,
+  "orcid": "0009-0006-4652-6165",
+  "public_repository": "https://github.com/alejandromuro2000-wq/PHASECAST-MURO",
+  "publication_date": "2026-08-10",
+  "restricted_archive_sha256": "277e2a8e32554cfa9a2f742673782781c62292e399be424b3789a6a372b9c6b4",
+  "rights": "All rights reserved",
+  "schema_version": "1.0.0",
+  "title": "PHASECAST / MURO: A Support-Conditioned Probabilistic Retrieval Architecture for Cross-Pass Resident Space Object Photometric Forecasting",
+  "version": "1.0.0"
+}

@@ -1,0 +1,16 @@
+{
+  "access": "restricted",
+  "affiliation": "Universidad Autónoma de Nayarit",
+  "archive_filename": "PHASECAST_FULL_RESEARCH_ARCHIVE_v1.0.tar.gz",
+  "archive_sha256": "277e2a8e32554cfa9a2f742673782781c62292e399be424b3789a6a372b9c6b4",
+  "concept_doi": "Pending concept DOI",
+  "creator": "Alejandro Natanael Muro Rubio",
+  "doi": "10.5281/zenodo.21870059",
+  "license_granted": false,
+  "orcid": "0009-0006-4652-6165",
+  "publication_date": "2026-08-10",
+  "rights": "All rights reserved",
+  "schema_version": "1.0.0",
+  "title": "PHASECAST / MURO: Full Research Archive — Version 1.0",
+  "version": "1.0.0"
+}

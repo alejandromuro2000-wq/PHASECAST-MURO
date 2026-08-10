@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this research record, please cite it as below."
+title: "PHASECAST / MURO: A Support-Conditioned Probabilistic Retrieval Architecture for Cross-Pass Resident Space Object Photometric Forecasting"
+type: report
+version: 1.0.0
+date-released: 2026-08-10
+authors:
+  - family-names: "Muro Rubio"
+    given-names: "Alejandro Natanael"
+    affiliation: "Universidad Autónoma de Nayarit"
+    orcid: "https://orcid.org/0009-0006-4652-6165"
+repository-code: "https://github.com/alejandromuro2000-wq/PHASECAST-MURO"
+doi: "10.5281/zenodo.21869975"
